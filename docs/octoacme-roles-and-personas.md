@@ -79,3 +79,56 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
 - Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
 
+---
+
+## Additional personas and roles (proposed additions)
+
+### Release Manager
+- Responsibilities:
+  - Own coordination of releases (scheduling windows, release checklist, stakeholder comms).
+  - Maintain and run the release checklist; coordinate final go/no‑go decision with Product and QA.
+  - Coordinate rollback or mitigation if post-release issues appear.
+- Interactions:
+  - Works closely with PM (scheduling & scope), DevOps/Platform (pipeline execution), QA (release verification), and Customer Success / Stakeholder Liaison (announcements).
+
+### Technical Program Manager (TPM)
+- Responsibilities:
+  - Coordinate large, cross-team technical efforts and dependencies.
+  - Track timeline and remove cross-team blockers; maintain dependency map.
+  - Run escalations for cross-team resource conflicts.
+- Interactions:
+  - Partners with Project Manager and engineering leads; escalates to PM or Product Lead when decisions or trade-offs are required.
+
+### DevOps / Platform Engineer
+- Responsibilities:
+  - Own CI/CD, deployment automation, infrastructure-as-code, observability, and runbooks.
+  - Implement and maintain rollback processes and test environments.
+- Interactions:
+  - Collaborates with Developers (integration/ops), Release Manager (deploys), QA (test infra), and Security Lead (compliance checks).
+
+### UX Researcher / Design Lead
+- Responsibilities:
+  - Run discovery and validation research; synthesize user insights.
+  - Validate design hypotheses and acceptance criteria from a usability perspective.
+- Interactions:
+  - Works with Product Managers (requirements), Developers (implementation), and Customer Success (user feedback).
+
+### Security / Privacy Lead
+- Responsibilities:
+  - Assess security and privacy risks; own security reviews and compliance actions.
+  - Define required mitigations and acceptance criteria for security-related work.
+- Interactions:
+  - Engages with DevOps (scans), Developers (remediation), TPM/PM (risk trade-offs), and Incident Response when needed.
+
+### Customer Success / Stakeholder Liaison
+- Responsibilities:
+  - Represent customer needs and coordinate stakeholder communications pre/post-release.
+  - Gather adoption feedback and surface support trends.
+- Interactions:
+  - Partners with PM and Product to prioritize customer issues, and with Release Manager to coordinate communications.
+
+For each new role, include:
+- A short responsibilities paragraph
+- Primary collaborators (one-line)
+- Primary escalation path (one-line)
+- Typical artifacts they own (checklists, runbooks, stakeholder notes)
